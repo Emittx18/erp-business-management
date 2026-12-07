@@ -49,6 +49,7 @@ in Mexico.
 
 - [Development Roadmap](ROADMAP.md)
 - [System Requirements](docs/requirements.md)
+- [System Architecture](docs/architecture.md)
 
 ## Development Principles
 
