@@ -1,8 +1,11 @@
 # ERP Business Management System
 
-## Project Overview
+## Overview
 
-A scalable, secure, and modular Enterprise Resource Planning (ERP) platform designed for startups and small and medium-sized enterprises (SMEs), particularly in Mexico.
+A scalable, secure, and modular Enterprise Resource
+Planning (ERP) platform designed for startups and
+small and medium-sized enterprises, particularly
+in Mexico.
 
 ## Project Objectives
 
@@ -14,18 +17,23 @@ A scalable, secure, and modular Enterprise Resource Planning (ERP) platform desi
 
 ## Technology Stack
 
-- **Programming Language:** C#
-- **Backend:** ASP.NET Core
-- **Database:** PostgreSQL
-- **ORM:** Entity Framework Core
-- **Frontend:** Blazor / React (planned)
-- **Architecture:** Modular Monolith
-- **Version Control:** Git and GitHub
-- **Containerization:** Docker (planned)
+| Component | Technology |
+|---|---|
+| Programming Language | C# |
+| Backend | ASP.NET Core |
+| Database | PostgreSQL |
+| ORM | Entity Framework Core |
+| Architecture | Modular Monolith |
+| Communication | REST API |
+| Version Control | Git and GitHub |
+| Containerization | Docker (planned) |
+| Testing | xUnit (planned) |
 
 ## Planned Modules
 
+- Company Management
 - Inventory Management
+- Product Management
 - Sales Management
 - Purchasing Management
 - Customer Management
@@ -34,27 +42,13 @@ A scalable, secure, and modular Enterprise Resource Planning (ERP) platform desi
 - Financial Reporting
 - User Authentication and Authorization
 - Business Analytics
-- Database Backup and Recovery
+- Audit Management
+- Backup and Recovery
 
-## Development Roadmap
+## Project Documentation
 
-- [ ] Requirements analysis
-- [ ] System architecture design
-- [ ] Database modeling
-- [ ] Backend development
-- [ ] Frontend development
-- [ ] Security implementation
-- [ ] Automated testing
-- [ ] Deployment
-- [ ] Continuous improvement
-
-## Long-Term Vision
-
-To develop a sustainable and commercially viable ERP platform that can evolve into a Software as a Service (SaaS) solution, supporting the digital transformation of emerging businesses.
-
-## Project Status
-
-Early development stage.
+- [Development Roadmap](ROADMAP.md)
+- [System Requirements](docs/requirements.md)
 
 ## Development Principles
 
@@ -62,8 +56,25 @@ Early development stage.
 - SOLID Principles
 - Modular Architecture
 - Secure Software Development
-- Continuous Learning
+- Automated Testing
 - Responsible AI-Assisted Development
+
+## Open-Source Vision
+
+The project aims to contribute to the open-source
+ecosystem through reusable C# libraries, PostgreSQL
+database templates, and business automation tools.
+
+## Long-Term Vision
+
+To develop a sustainable, scalable, and commercially
+viable ERP platform that can evolve into a Software
+as a Service (SaaS) solution, supporting the digital
+transformation of emerging businesses in Mexico.
+
+## Project Status
+
+Early development stage - planning and architecture.
 
 ## Author
 
