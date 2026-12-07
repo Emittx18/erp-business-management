@@ -50,6 +50,8 @@ in Mexico.
 - [Development Roadmap](ROADMAP.md)
 - [System Requirements](docs/requirements.md)
 - [System Architecture](docs/architecture.md)
+- [Database Design](docs/database-design.md)
+- [PostgreSQL Database Schema](database/schema.sql)
 
 ## Development Principles
 
